@@ -6,25 +6,21 @@ node_modules/
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
 
-# Uploaded files
+# Uploaded user files
 backend/uploads/
-backend/uploads/**
 backend/uploads/resumes/
-backend/uploads/resumes/**
+uploads/
+uploads/resumes/
 
-# Keep upload directories but not their contents
-!backend/uploads/
-!backend/uploads/resumes/
-!backend/uploads/resumes/.gitkeep
-
-# Aider
+# AI coding tools / local state
 .aider*
-.aider.chat.history.md
-.aider.input.history
-
-# Claude local settings
+.aider/
 .claude/
+.aider.tags.cache.v4/
 
 # Logs
 *.log
@@ -35,8 +31,20 @@ pnpm-debug.log*
 # Build output
 dist/
 build/
-coverage/
+.vite/
 
-# OS
+# OS/editor files
 .DS_Store
 Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files
+tmp/
+temp/
